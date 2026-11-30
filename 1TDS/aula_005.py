@@ -14,3 +14,6 @@ for i in range(1, quantidade + 1):
 print("\nTodas as idades foram registadas!")
 print("Turma: 1TDS")
 
+
+#
+

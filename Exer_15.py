@@ -51,3 +51,13 @@ else:
     print("Goddbay!!!")
 
 
+#Exercicio 15
+#o jogo e pedra, papel e tesoura
+
+#Este programa permete ao jogador que é utilizador escolher entre pedra, papel ou tesoura
+#o computador tambem escolhe entre pedra, papel ou tesoura o computador faz um papel aleatorio
+#e no final o programa compara as duas escolhas feitas pelo jogador e o computador
+#pra saber quem ganhou o programa faz assim
+#se o jogadro colocasse pedra e o computador colocar tesoura o jogador ganha
+#se o jogador colocasse papel e o computador colocar tesoura o jogador perde
+#se o jogador colocasse tesoura e o computador colocar pedra o jogador perde
