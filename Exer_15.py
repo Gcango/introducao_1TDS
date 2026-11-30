@@ -50,4 +50,4 @@ else:
 
     print("Goddbay!!!")
 
-
+""" O programa importa a biblioteca random, para o computador conseguir escolher aleatoriamente. Além disso, o prgrama cria duas pontuações, uma para o utilizador e outra para o computador, ambas iniciadas em 0. Ele cria uma lista com 3 opções de jogo: Pedra (r), Tesoura (t) e Papel (p) e para sair do jogo (q)"""
