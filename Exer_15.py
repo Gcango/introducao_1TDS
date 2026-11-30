@@ -50,4 +50,23 @@ else:
 
     print("Goddbay!!!")
 
+<<<<<<< HEAD
 """ O programa importa a biblioteca random, para o computador conseguir escolher aleatoriamente. Além disso, o prgrama cria duas pontuações, uma para o utilizador e outra para o computador, ambas iniciadas em 0. Ele cria uma lista com 3 opções de jogo: Pedra (r), Tesoura (t) e Papel (p) e para sair do jogo (q)"""
+=======
+
+
+
+
+
+
+
+"""Neste exercício, entendi como funciona o jogo Pedra, Papel e Tesoura em Python.
+ Aprendi que podemos usar o random.randint() para o computador escolher uma opção 
+aleatória, e utilizar as condições if, elif e else para verificar quem ganhou ou perdeu.
+ Também percebi como adicionar pontos ao jogador e ao computador e, no final,
+ comparar as pontuações para descobrir quem venceu o jogo."""
+
+
+
+
+>>>>>>> 1a8b33e (Coemntário sobre o exercício 15)
