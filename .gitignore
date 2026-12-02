@@ -1,0 +1,11 @@
+﻿Ficheiros temporários do Python
+pycache/
+pycache/
+*.py[cod]
+
+Ambientes virtuais
+.venv/
+venv/
+
+Configurações locais
+.env
