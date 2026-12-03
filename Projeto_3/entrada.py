@@ -1,31 +1,30 @@
 
-import config
-
-
-def quantidade_valida(texto):
-    try:
-        quantidade = int(texto)
-        return 1 <= quantidade <= config.MAX_PESSOAS
-
-    except ValueError:
-        return False
+# Importar configurações do config.py
+from config import MIN_PESSOAS, MAX_PESSOAS, MESES
 
 
 def pedir_quantidade():
+    """Pede e valida o número de pessoas."""
+
     while True:
-        texto = input("Quantas pessoas vão participar? ")
+        try:
+            quantidade = int(
+                input("Quantas pessoas tem o grupo? (1 a 100): ")
+            )
 
-        if quantidade_valida(texto):
-            return int(texto)
+            if MIN_PESSOAS <= quantidade <= MAX_PESSOAS:
+                return quantidade
 
-        print("Quantidade inválida! Tenta novamente.")
+            print("Erro! Escolha um número entre 1 e 100.")
+
+        except ValueError:
+            print("Erro! Introduza apenas números inteiros.")
 
 
-def formatar_data(data):
-    meses = [
-        "Jan", "Feb", "Mar", "Apr",
-        "May", "Jun", "Jul", "Aug",
-        "Sep", "Oct", "Nov", "Dec"
-    ]
+def mostrar_data(dia, mes):
+    """Mostra a data no formato 29 Jul."""
 
-    return f"{data.day} {meses[data.month - 1]}"
+    nome_mes = MESES[mes - 1]
+
+    return f"{dia} {nome_mes}"
+
